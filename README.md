@@ -9,7 +9,7 @@ Delta gets supplier invoices and someone has to check each one by hand. The bot 
 The bot checks each invoice in this order. The first rule that fails puts the invoice on hold.
 
 1. No PO number: HOLD, reason "Missing PO"
-2. Vendor is not on the approved list: HOLD, reason "Unknown Vendor"
+2. Vendor is not on the approved list: HOLD, reason "Unknown vendor"
 3. Invoice total is more than 2% away from the PO total: HOLD, reason "Amount differs from PO by more than 2%"
 
 If none of them fails, the invoice is READY. An invoice that is exactly 2% away is still READY.
